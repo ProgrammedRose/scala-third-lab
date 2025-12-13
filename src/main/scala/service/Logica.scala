@@ -12,11 +12,10 @@ object Logica {
   
   def runProgram(): Unit = {
     val inputs = LazyInput.iterator()
-
-    // Show price list
+    
     showPriceList()
 
-    // Build menu loop (recursive, functional)
+    // Цикл меню
     @tailrec
     def buildLoop(currentMenu: List[Drink]): List[Drink] = {
       val kind = chooseDrinkKind(inputs)
@@ -38,10 +37,6 @@ object Logica {
     println("\nПо итогу:")
     renderMenu(finalMenu)
     println("\nБлагодарствуем!")
-    
-    
-    
-    
   }
   
   
